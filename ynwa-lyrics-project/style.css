@@ -1,0 +1,19 @@
+h1 {
+    text-align: center;
+    color: red;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+button {
+    display: block;
+    margin:auto
+}
+
+p {
+    font-weight: bold;
+    color: black;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-size:larger
+}
